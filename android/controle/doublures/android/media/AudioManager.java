@@ -1,0 +1,1 @@
+package android.media; import java.util.List; public class AudioManager { public static abstract class AudioRecordingCallback { public void onRecordingConfigChanged(List<AudioRecordingConfiguration> c){} } public void registerAudioRecordingCallback(AudioRecordingCallback c,android.os.Handler h){} public void unregisterAudioRecordingCallback(AudioRecordingCallback c){} }

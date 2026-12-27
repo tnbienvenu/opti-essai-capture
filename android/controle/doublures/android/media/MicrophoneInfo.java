@@ -1,0 +1,1 @@
+package android.media; import java.util.*; public final class MicrophoneInfo { public static final class Coordinate3F{ public final float x=0,y=0,z=0; } public String getDescription(){return null;} public int getLocation(){return 0;} public Coordinate3F getPosition(){return null;} public List<android.util.Pair<Integer,Integer>> getChannelMapping(){return null;} }

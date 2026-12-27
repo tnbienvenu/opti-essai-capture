@@ -1,0 +1,2 @@
+package android.app; import android.content.*; import android.os.IBinder;
+public abstract class Service extends ContextWrapper { public static final int START_NOT_STICKY=2, STOP_FOREGROUND_REMOVE=1; public Service(){super(null);} public abstract IBinder onBind(Intent i); public int onStartCommand(Intent i,int a,int b){return 0;} public void onDestroy(){} public final void stopSelf(){} public final void startForeground(int i,Notification n,int t){} public final void stopForeground(int f){} }
